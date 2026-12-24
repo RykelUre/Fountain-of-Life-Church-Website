@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <rect
+    x="0"
+    y="0"
+    width="64"
+    height="64"
+    rx="32"
+    ry="32"
+    fill="#1CA9A6"
+    />
+    
+  <rect
+    x="4.5"
+    y="5"
+    width="55"
+    height="55"
+    rx="30"
+    ry="30"
+    fill="#f9fbfbd4"
+    />
+
+  <line
+    x1="10"
+    y1="50"
+    x2="54"
+    y2="50"
+    stroke="#0B6E4F"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="10"
+    y1="39"
+    x2="20"
+    y2="45"
+    stroke="#1CA9A6"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="44"
+    y1="45"
+    x2="54"
+    y2="39"
+    stroke="#1CA9A6"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="m12 20 A15 17 0 1 0 52 20"
+    fill="none"
+    stroke="#1CA9A6"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="25"
+    y1="33"
+    x2="30"
+    y2="39"
+    stroke="#F9FBFB"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="34"
+    y1="39"
+    x2="39"
+    y2="32"
+    stroke="#F9FBFB"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+
+  <path d="M40 20L24 20M32 10l0 25" 
+    fill="none"
+    stroke="#d4af37b7"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+</svg>
